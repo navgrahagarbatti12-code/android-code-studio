@@ -31,7 +31,7 @@
       app:icon="@drawable/ic_folder"
       android:text="import project"
       app:iconGravity="textStart"
-      />
+       app:cornerRadius="12dp" android:minHeight="48dp" />
 
   </LinearLayout>
 
@@ -44,7 +44,7 @@
     app:startIconDrawable="@drawable/ic_search"
     app:endIconMode="clear_text"
     app:boxBackgroundMode="filled"
-    style="@style/Widget.Material3.TextInputLayout.FilledBox">
+    style="@style/Widget.Material3.TextInputLayout.FilledBox" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
     <com.google.android.material.textfield.TextInputEditText
       android:id="@+id/searchEditText"
