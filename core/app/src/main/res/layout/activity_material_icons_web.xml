@@ -20,7 +20,7 @@
             app:navigationIcon="@drawable/ic_arrow_back"
             app:navigationIconTint="?attr/colorOnSurface"
             app:title="Material Icons"
-            app:titleTextAppearance="@style/TextAppearance.Material3.HeadlineSmall" />
+            app:titleTextAppearance="@style/TextAppearance.Material3.HeadlineSmall"  android:paddingStart="8dp" android:paddingEnd="8dp" />
 
     </com.google.android.material.appbar.AppBarLayout>
 
