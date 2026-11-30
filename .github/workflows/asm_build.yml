@@ -150,24 +150,36 @@ jobs:
             grep -n '^editor = ' "$f"
           done
 
+      - name: Generate temporary debug signing key
+        run: |
+          mkdir -p signing
+          rm -f signing/signing-key.jks
+          keytool -genkeypair -v \
+            -keystore signing/signing-key.jks \
+            -storepass "androidcs-debug-2026" \
+            -keypass "androidcs-debug-2026" \
+            -alias androidcs \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=Android Code Studio Debug,O=Build,C=IN"
+
       - name: Create local.properties
         run: |
-          echo "signing.storeFile=signing/signing-key.jks" >> local.properties
-          echo "signing.storePassword=${{ secrets.SIGNING_SK_PASSWORD }}" >> local.properties
-          echo "signing.keyAlias=androidcs" >> local.properties
-          echo "signing.keyPassword=${{ secrets.SIGNING_SK_PASSWORD }}" >> local.properties
+          cat > local.properties <<'PROPERTIES'
+          signing.storeFile=signing/signing-key.jks
+          signing.storePassword=androidcs-debug-2026
+          signing.keyAlias=androidcs
+          signing.keyPassword=androidcs-debug-2026
+          PROPERTIES
 
       - name: Assemble APK
-        env:
-          SIGNING_STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
-          SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
         run: |
-          env SIGNING_STORE_PASSWORD="$SIGNING_STORE_PASSWORD" \
-              SIGNING_KEY_PASSWORD="$SIGNING_KEY_PASSWORD" \
-              PROJECT_CONFIG_KT_BASE_VERSION_CODE="$VERSION_CODE" \
-              REVISION_NUM="$REVISION_NUM" \
-              MAIN_VERSION="$MAIN_VERSION" \
-              ./gradlew assemble${{ env.BUILD_TYPE }} -DMAIN_VERSION="$MAIN_VERSION" -DREVISION_NUM="$REVISION_NUM" -DANDROID_VERSION_CODE="$VERSION_CODE" -DPROJECT_CONFIG_KT_BASE_VERSION_CODE="$VERSION_CODE" -DSIGNING_STORE_PASSWORD="$SIGNING_STORE_PASSWORD" -DSIGNING_KEY_PASSWORD="$SIGNING_KEY_PASSWORD"
+          ./gradlew assemble${{ env.BUILD_TYPE }} \
+            -DMAIN_VERSION="$MAIN_VERSION" \
+            -DREVISION_NUM="$REVISION_NUM" \
+            -DANDROID_VERSION_CODE="$VERSION_CODE" \
+            -DPROJECT_CONFIG_KT_BASE_VERSION_CODE="$VERSION_CODE" \
+            -DSIGNING_STORE_PASSWORD="androidcs-debug-2026" \
+            -DSIGNING_KEY_PASSWORD="androidcs-debug-2026"
 
       - name: Rename APKs
         run: |
