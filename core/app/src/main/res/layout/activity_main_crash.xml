@@ -30,7 +30,7 @@
       app:title="IDE Configurations"
       app:subtitle="IDE build system configurations"
       app:subtitleCentered="true"
-      app:titleCentered="true" />
+      app:titleCentered="true"  android:paddingStart="8dp" android:paddingEnd="8dp" />
 
   </com.google.android.material.appbar.AppBarLayout>
 
