@@ -46,21 +46,21 @@
              android:layout_width="wrap_content"
              style="@style/Widget.Material3.Button.TonalButton"
              android:id="@+id/btnSkip"
-             android:text="@string/skip_for_1_min" />
+             android:text="@string/skip_for_1_min"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <com.google.android.material.button.MaterialButton
              android:layout_height="wrap_content"
              android:layout_width="wrap_content"
              style="@style/Widget.Material3.Button.TonalButton"
              android:id="@+id/btnClose"
-             android:text="@string/btn_close" />
+             android:text="@string/btn_close"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <com.google.android.material.button.MaterialButton
              android:layout_height="wrap_content"
              android:layout_width="wrap_content"
              style="@style/Widget.Material3.Button.TonalButton"
              android:id="@+id/btnUpdateAll"
-             android:text="@string/update_all" />
+             android:text="@string/update_all"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
     </LinearLayout>
 
