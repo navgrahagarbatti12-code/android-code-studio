@@ -82,7 +82,8 @@ class MainActivity : EdgeToEdgeIDEActivity() {
   override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     tomIDEUpdater = TomIDEUpdater(this)
-    tomIDEUpdater.checkForUpdates()
+    // Fork build: disable upstream automatic APK updater to avoid replacing customized builds.
+    // Updates will be installed manually from this fork's releases.
 
     openLastProject()
 
