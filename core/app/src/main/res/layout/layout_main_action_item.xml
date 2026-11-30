@@ -9,7 +9,7 @@
     app:cardElevation="0dp"
     app:cardCornerRadius="8dp"
     app:strokeWidth="0dp"
-    app:cardBackgroundColor="?attr/colorSurfaceContainerLow">
+    app:cardBackgroundColor="?attr/colorSurfaceContainerLow" app:strokeColor="?attr/colorOutlineVariant">
 
     <com.google.android.material.button.MaterialButton
         style="@style/Widget.Material3.Button.TextButton.Icon"
@@ -28,7 +28,7 @@
         app:rippleColor="@android:color/transparent"
         app:iconTint="?attr/colorOnBackground"
         tools:icon="@drawable/ic_add"
-        tools:text="@string/msg_create_new_project" />
+        tools:text="@string/msg_create_new_project"  android:minHeight="48dp" />
         
 </com.google.android.material.card.MaterialCardView>
 
