@@ -24,7 +24,7 @@
             android:layout_marginEnd="8dp"
             app:icon="@drawable/ic_add"
             app:iconSize="20dp"
-            android:contentDescription="@string/terminal_new_session" />
+            android:contentDescription="@string/terminal_new_session"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_close_terminal"
@@ -34,7 +34,7 @@
             android:layout_marginEnd="8dp"
             app:icon="@drawable/ic_close"
             app:iconSize="20dp"
-            android:contentDescription="@string/terminal_close_session" />
+            android:contentDescription="@string/terminal_close_session"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <View
             android:layout_width="0dp"
@@ -98,7 +98,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
                 android:text="@string/terminal_create_first"
-                style="@style/Widget.Material3.Button" />
+                style="@style/Widget.Material3.Button"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         </LinearLayout>
 
