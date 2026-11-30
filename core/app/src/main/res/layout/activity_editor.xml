@@ -27,7 +27,7 @@
       app:cardBackgroundColor="?attr/colorSurface"
       app:cardCornerRadius="@dimen/editor_container_corners"
       app:cardElevation="0dp"
-      app:strokeWidth="0dp">
+      app:strokeWidth="0dp" app:strokeColor="?attr/colorOutlineVariant">
 
       <include
         android:id="@+id/content"
