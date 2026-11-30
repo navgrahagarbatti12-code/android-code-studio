@@ -11,7 +11,7 @@
         android:layout_height="?attr/actionBarSize"
         android:layout_width="match_parent"
         style="@style/Widget.Material3.Toolbar.Surface"
-        android:id="@+id/toolbar">
+        android:id="@+id/toolbar" android:paddingStart="8dp" android:paddingEnd="8dp">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/gotoMyProj"
@@ -20,7 +20,7 @@
             app:icon="@drawable/ic_arrow_back"
             app:cornerRadius="6dp"
             android:layout_marginStart="8dp"
-            android:text="Goto my project" />
+            android:text="Goto my project"  android:minHeight="48dp" />
 
     </com.google.android.material.appbar.MaterialToolbar>
 
