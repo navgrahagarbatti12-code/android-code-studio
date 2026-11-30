@@ -58,7 +58,7 @@
           android:layout_height="wrap_content"
           android:layout_marginTop="8dp"
           android:layout_marginBottom="8dp"
-          android:hint="@string/project_name">
+          android:hint="@string/project_name" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/projectNameInput"
@@ -72,7 +72,7 @@
           android:layout_height="wrap_content"
           android:layout_marginTop="8dp"
           android:layout_marginBottom="8dp"
-          android:hint="@string/package_name">
+          android:hint="@string/package_name" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/packageNameInput"
@@ -90,7 +90,7 @@
           android:hint="@string/project_location"
           app:endIconMode="custom"
           app:endIconDrawable="@drawable/ic_folder"
-          app:endIconContentDescription="@string/browse">
+          app:endIconContentDescription="@string/browse" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/saveLocationInput"
@@ -104,7 +104,7 @@
           android:layout_marginTop="8dp"
           android:layout_marginBottom="8dp"
           android:hint="@string/language"
-          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu">
+          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.MaterialAutoCompleteTextView
             android:id="@+id/languageInput"
@@ -120,7 +120,7 @@
           android:layout_marginTop="8dp"
           android:layout_marginBottom="8dp"
           android:hint="@string/minimum_sdk"
-          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu">
+          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.MaterialAutoCompleteTextView
             android:id="@+id/minSdkInput"
@@ -138,7 +138,7 @@
           android:layout_marginTop="8dp"
           android:layout_marginBottom="8dp"
           android:hint="@string/native_language"
-          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu">
+          style="@style/Widget.Material3.TextInputLayout.FilledBox.ExposedDropdownMenu" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
           <com.google.android.material.textfield.MaterialAutoCompleteTextView
             android:id="@+id/nativeLanguageInput"
@@ -158,7 +158,7 @@
           android:text="@string/ndk_version_auto"
           style="@style/Widget.Material3.Button.OutlinedButton"
           app:icon="@drawable/ic_settings"
-          app:iconGravity="start" />
+          app:iconGravity="start"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <com.google.android.material.materialswitch.MaterialSwitch
           android:id="@+id/useKtsSwitch"
@@ -194,7 +194,7 @@
             android:layout_height="wrap_content"
             android:text="@string/back"
             android:visibility="gone"
-            style="@style/Widget.Material3.Button.TextButton" />
+            style="@style/Widget.Material3.Button.TextButton"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
           <Space
             android:layout_width="8dp"
@@ -205,7 +205,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="@string/create"
-            android:visibility="gone" />
+            android:visibility="gone"  app:cornerRadius="12dp" android:minHeight="48dp" />
         </LinearLayout>
       </LinearLayout>
 
