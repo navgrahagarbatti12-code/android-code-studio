@@ -28,7 +28,7 @@
           app:title="@string/app_name"
           app:subtitle="@string/subtitle_desc"
           app:subtitleCentered="true"
-          app:titleCentered="true" />
+          app:titleCentered="true"  android:paddingStart="8dp" android:paddingEnd="8dp" />
     </com.google.android.material.appbar.AppBarLayout>
     <FrameLayout
       android:id="@+id/fragment_containers_parent"
