@@ -25,7 +25,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_margin="4dp"
-        >
+         app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
         <AutoCompleteTextView
             android:id="@+id/ndks_dropdown"
@@ -53,7 +53,7 @@
             app:icon="@drawable/download"
             style="@style/Widget.Material3.Button.TonalButton"
             app:backgroundTint="?attr/colorSurfaceContainerHigh"
-            android:text="Download" />
+            android:text="Download"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/remove_btn"
@@ -71,7 +71,7 @@
             app:iconPadding="0dp"
             app:iconGravity="textTop"
             app:icon="@drawable/ic_delete"
-            />
+             app:cornerRadius="12dp" />
 
     </LinearLayout>
 
