@@ -34,7 +34,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/classtype_class"
-        app:icon="@drawable/ic_language_java" />
+        app:icon="@drawable/ic_language_java"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
       <com.google.android.material.button.MaterialButton
         android:id="@+id/type_activity"
@@ -42,7 +42,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/classtype_activity"
-        app:icon="@drawable/ic_filetype_activity" />
+        app:icon="@drawable/ic_filetype_activity"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
       <com.google.android.material.button.MaterialButton
         android:id="@+id/type_interface"
@@ -50,7 +50,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/title_interface"
-        app:icon="@drawable/ic_filetype_interface" />
+        app:icon="@drawable/ic_filetype_interface"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
       <com.google.android.material.button.MaterialButton
         android:id="@+id/type_enum"
@@ -58,7 +58,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="@string/classtype_enum"
-        app:icon="@drawable/ic_filetype_enum" />
+        app:icon="@drawable/ic_filetype_enum"  app:cornerRadius="12dp" android:minHeight="48dp" />
 
     </com.google.android.material.button.MaterialButtonToggleGroup>
 
@@ -74,7 +74,7 @@
     android:hint="@string/file_name"
     app:counterEnabled="true"
     app:counterMaxLength="40"
-    app:startIconDrawable="@drawable/ic_file_rename">
+    app:startIconDrawable="@drawable/ic_file_rename" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
 
     <com.google.android.material.textfield.TextInputEditText
       android:layout_width="match_parent"
