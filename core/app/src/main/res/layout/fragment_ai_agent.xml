@@ -4,14 +4,15 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:padding="16dp">
+    android:padding="20dp"
+    android:background="?attr/colorSurface">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="@string/ai_agent_title"
         android:textAppearance="@style/TextAppearance.Material3.HeadlineSmall"
-        android:layout_marginBottom="16dp" />
+        android:layout_marginBottom="18dp" />
 
     <TextView
         android:layout_width="match_parent"
@@ -23,9 +24,9 @@
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
+        android:layout_marginBottom="18dp"
         app:boxStrokeColor="?attr/colorPrimary"
-        app:hintTextColor="?attr/colorPrimary" app:boxCornerRadiusTopStart="12dp" app:boxCornerRadiusTopEnd="12dp" app:boxCornerRadiusBottomStart="12dp" app:boxCornerRadiusBottomEnd="12dp">
+        app:hintTextColor="?attr/colorPrimary" app:boxCornerRadiusTopStart="18dp" app:boxCornerRadiusTopEnd="18dp" app:boxCornerRadiusBottomStart="18dp" app:boxCornerRadiusBottomEnd="18dp">
 
         <com.google.android.material.textfield.TextInputEditText
             android:id="@+id/et_prompt"
@@ -42,7 +43,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
-        android:layout_marginBottom="16dp">
+        android:layout_marginBottom="18dp">
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_send"
@@ -52,7 +53,7 @@
             android:layout_marginEnd="8dp"
             android:text="@string/ai_agent_send"
             android:enabled="false"
-            app:icon="@drawable/ic_send"  app:cornerRadius="12dp" android:minHeight="48dp" />
+            app:icon="@drawable/ic_send"  app:cornerRadius="16dp" android:minHeight="48dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btn_settings"
@@ -60,7 +61,7 @@
             android:layout_height="wrap_content"
             android:text="@string/ai_agent_settings"
             app:icon="@drawable/ic_settings"
-            style="@style/Widget.Material3.Button.OutlinedButton"  app:cornerRadius="12dp" android:minHeight="48dp" />
+            style="@style/Widget.Material3.Button.OutlinedButton"  app:cornerRadius="16dp" android:minHeight="48dp" />
 
     </LinearLayout>
 

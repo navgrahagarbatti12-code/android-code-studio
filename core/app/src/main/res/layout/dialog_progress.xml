@@ -5,7 +5,7 @@
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:padding="24dp"
-    android:gravity="center">
+    android:gravity="center" android:background="?attr/colorSurface">
     
     <com.google.android.material.progressindicator.CircularProgressIndicator
         android:layout_width="wrap_content"

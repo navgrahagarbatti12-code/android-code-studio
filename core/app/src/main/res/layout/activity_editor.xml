@@ -25,7 +25,7 @@
       android:layout_width="match_parent"
       android:layout_height="match_parent"
       app:cardBackgroundColor="?attr/colorSurface"
-      app:cardCornerRadius="@dimen/editor_container_corners"
+      app:cardCornerRadius="22dp"
       app:cardElevation="0dp"
       app:strokeWidth="0dp" app:strokeColor="?attr/colorOutlineVariant">
 
@@ -42,7 +42,7 @@
     android:layout_width="wrap_content"
     android:layout_height="match_parent"
     android:layout_gravity="start"
-    app:elevation="8dp">
+    app:elevation="2dp">
 
     <androidx.fragment.app.FragmentContainerView
       android:id="@+id/drawer_sidebar"

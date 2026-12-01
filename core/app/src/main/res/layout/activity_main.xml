@@ -6,7 +6,7 @@
   android:layout_height="match_parent"
   android:animateLayoutChanges="true"
   android:orientation="vertical"
-  tools:ignore="RtlCompat">
+  tools:ignore="RtlCompat" android:background="?attr/colorSurface">
 
     <com.google.android.material.appbar.AppBarLayout
       android:id="@+id/appbar"
@@ -16,19 +16,19 @@
       app:layout_constraintEnd_toEndOf="parent"
       app:layout_constraintStart_toStartOf="parent"
       app:layout_constraintTop_toTopOf="parent"
-      android:background="@android:color/transparent"
+      android:background="?attr/colorSurface"
       android:fitsSystemWindows="true">
 
         <com.google.android.material.appbar.MaterialToolbar
           android:id="@+id/appToolBar"
           android:layout_width="match_parent"
-          android:layout_height="?attr/actionBarSize"
+          android:layout_height="64dp"
           app:titleTextAppearance="@style/TextAppearance.AndroidIDE.TitleLarge.Bold"
           app:subtitleTextAppearance="@style/TextAppearance.Material3.BodySmall"
           app:title="@string/app_name"
           app:subtitle="@string/subtitle_desc"
           app:subtitleCentered="true"
-          app:titleCentered="true"  android:paddingStart="8dp" android:paddingEnd="8dp" />
+          app:titleCentered="true" android:paddingStart="16dp" android:paddingEnd="16dp" app:contentInsetStartWithNavigation="16dp" />
     </com.google.android.material.appbar.AppBarLayout>
     <FrameLayout
       android:id="@+id/fragment_containers_parent"
